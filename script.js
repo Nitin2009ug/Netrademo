@@ -1,3 +1,7 @@
+//========================
+// clock
+//========================
+
 function updateClock()
 {
     const clock = document.getElementById("clock");
@@ -11,3 +15,4 @@ function updateClock()
 
 updateClock();
 setInterval(updateClock, 1000);
+
